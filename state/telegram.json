@@ -242,7 +242,7 @@
         77
       ],
       "control_id": 78,
-      "control_sig": "51d374ae5cdd",
+      "control_sig": "4a067788dc21",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-20T20:30:00+03:30",
@@ -293,7 +293,7 @@
         80
       ],
       "control_id": 81,
-      "control_sig": "e7df6ae3eccd",
+      "control_sig": "6d24e4ea1c6e",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-21T17:30:00+03:30",
@@ -344,7 +344,7 @@
         83
       ],
       "control_id": 84,
-      "control_sig": "e13c699fa0ed",
+      "control_sig": "93de9ca22eba",
       "by": "گروه تأیید",
       "error": null,
       "ig_auto": {
@@ -387,7 +387,7 @@
       }
     },
     "2026-12-23-p12-gmail": {
-      "status": "approved",
+      "status": "published",
       "hash": "7e049d1230dc5804",
       "version": 1,
       "preview_ids": [
@@ -397,9 +397,9 @@
         88
       ],
       "control_id": 89,
-      "control_sig": "3cc6832de5f6",
+      "control_sig": "fefe13964e79",
       "by": "گروه تأیید",
-      "error": "sendMediaGroup: Forbidden: bot is not a member of the channel chat",
+      "error": null,
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-23T20:30:00+03:30",
@@ -407,6 +407,75 @@
         "at": "2026-12-19T07:39:55+00:00",
         "metricool_id": "475583764",
         "uuid": "4417175806699849965"
+      },
+      "published_ids": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "published_at": "2026-12-23T18:09:59.133601+00:00",
+      "buttons": "message",
+      "bale": {
+        "status": "published",
+        "ids": [
+          112,
+          113,
+          114,
+          115
+        ],
+        "mode": "album+buttons",
+        "at": "2026-12-23T18:10:02.756875+00:00"
+      },
+      "rubika_job": {
+        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
+        "channel": "@forwardyar",
+        "version": 1,
+        "text": "پیامکها به Gmail خودتون، با رمز برنامه 📧\n\nفرواردیار ایمیل رو مستقیم از گوشی و از حساب خودتون میفرسته. برای Gmail یه «رمز برنامه» (App Password) لازمه:\n\n1️⃣ تایید دومرحله ای حساب گوگل رو روشن کنید\n2️⃣ صفحه App passwords رو باز کنید\n3️⃣ یه رمز ۱۶ حرفی بسازید و کپی کنید\n4️⃣ تو فرواردیار بچسبونید و «ایمیل آزمایشی» رو بزنید\n\n🔒 رمز برنامه روی گوشی خودتون رمزنگاری میشه. این رمز رو برای هیچ کس نفرستید.\nراهنمای گام به گام و ویدیو داخل برنامه هست.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "files": [
+          {
+            "path": "content/posts/2026-12-23-p12-gmail/slide-1.jpg",
+            "kind": "Image"
+          },
+          {
+            "path": "content/posts/2026-12-23-p12-gmail/slide-2.jpg",
+            "kind": "Image"
+          },
+          {
+            "path": "content/posts/2026-12-23-p12-gmail/slide-3.jpg",
+            "kind": "Image"
+          }
+        ],
+        "published_at": "2026-12-23T18:09:59.133601+00:00",
+        "deadline": "2026-12-25T18:09:59.133601+00:00",
+        "caption": "پیامکها به Gmail خودتون، با رمز برنامه 📧\n\nفرواردیار ایمیل رو مستقیم از گوشی و از حساب خودتون میفرسته. برای Gmail یه «رمز برنامه» (App Password) لازمه:\n\n1️⃣ تایید دومرحله ای حساب گوگل رو روشن کنید\n2️⃣ صفحه App passwords رو باز کنید\n3️⃣ یه رمز ۱۶ حرفی بسازید و کپی کنید\n4️⃣ تو فرواردیار بچسبونید و «ایمیل آزمایشی» رو بزنید\n\n🔒 رمز برنامه روی گوشی خودتون رمزنگاری میشه. این رمز رو برای هیچ کس نفرستید.\nراهنمای گام به گام و ویدیو داخل برنامه هست.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "cta": "⬇️ دانلود با دوره آزمایشی رایگان:",
+        "links": "کافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "buttons": [
+          {
+            "text": "کافه بازار",
+            "url": "https://cafebazaar.ir/app/ir.forwardyar.app"
+          },
+          {
+            "text": "مایکت",
+            "url": "https://myket.ir/app/ir.forwardyar.app"
+          }
+        ]
+      },
+      "rubika": {
+        "status": "queued",
+        "via": "host",
+        "at": "2026-12-23T18:10:03.259923+00:00"
+      },
+      "eitaa": {
+        "status": "published",
+        "ids": [
+          188829725,
+          188829734,
+          188829739
+        ],
+        "mode": "photos",
+        "at": "2026-12-23T18:10:09.119363+00:00"
       }
     },
     "2026-12-24-p04-rule-steps": {

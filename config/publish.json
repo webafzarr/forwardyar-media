@@ -49,6 +49,7 @@
     "channel": "@forwardyar",
     "since": "2026-12-20T00:00:00+03:30",
     "mode": "host",
+    "retry_failed": "1405-10-02",
     "buttons": "both"
   },
   "eitaa": {

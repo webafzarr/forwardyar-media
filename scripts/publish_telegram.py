@@ -749,7 +749,7 @@ def control_text(p, st):
             'partial': f'⚠️ نیمه‌کاره ({err})',
             'unknown': f'❓ نامشخص، پاسخ {label} نرسید؛ کانال {label} را ببینید (دوباره فرستاده نمی‌شود) ({err})',
             'error': f'⚠️ خطا، در اجرای بعدی دوباره ({err})',
-            'failed': f'⚠️ پس از {BALE_MAX_TRIES} بار نرفت ({err})'.translate(FA_DIGITS),
+            'failed': f'⚠️ پس از {b.get("tries") or BALE_MAX_TRIES} بار نرفت ({err})'.translate(FA_DIGITS),
             'late': '⌛️ دیر شد و فرستاده نشد',
             'queued': '⏳ در صف هاست ایران (هر ۱۰ دقیقه)',
         }.get(b.get('status'), str(b.get('status'))))
@@ -882,7 +882,11 @@ def mirror(name, state, cfg, posts, review, links):
         for pid, st0 in state['posts'].items():
             b0 = st0.get(name) or {}
             if b0.get('status') == 'failed':
-                st0[name] = {**b0, 'status': 'error', 'tries': 0}
+                if b0.get('via') == 'host':  # رله‌ی هاست: کار تازه با برچسب؛ نتیجه‌ی کهنه‌ی بی این برچسب خوانده نمی‌شود
+                    st0.pop(name)
+                    st0[f'{name}_retry'] = retry
+                else:
+                    st0[name] = {**b0, 'status': 'error', 'tries': 0}
                 log(f'{label} retry_failed {retry}: {pid}')
         state[f'{name}_retry'] = retry
         save_json(STATE, state)
@@ -968,11 +972,13 @@ def rubika_host(state, posts, review, links, since, chat, channel, buttons=None)
                 if parts:  # رله‌ی قدیمی هاست این‌ها را نمی‌خواند و همان text با لینک را می‌فرستد
                     st['rubika_job'].update(caption=parts['single' if is_single(p) else 'album'], cta=parts['cta'],
                                             links=parts['links'], buttons=parts['buttons'])
+                if st.get('rubika_retry'):
+                    st['rubika_job']['retry'] = st['rubika_retry']
                 new = {'status': 'queued', 'via': 'host', 'at': now().isoformat()}
                 log(f'rubika queued for host: {p["id"]} ({len(files)} files)')
         elif r.get('via') == 'host':
             h = host.get(p['id'])
-            if isinstance(h, dict) and h.get('status') not in (None, 'sending'):
+            if isinstance(h, dict) and h.get('status') not in (None, 'sending') and h.get('retry') == st.get('rubika_retry'):
                 cand = {**{k: v for k, v in h.items() if k != 'inflight'}, 'via': 'host'}
                 if cand != r:
                     new = cand

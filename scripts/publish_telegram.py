@@ -503,12 +503,37 @@ def eitaa_check(state, channel):
     return new['ok']
 
 
-def eitaa_send(chat, p, caption):
-    """خروجی مثل bale_send. هر تصویر یک sendFile (ایتایار آلبوم ندارد)، متن زیر اولی؛ ریلز یک فایل ویدیو."""
+def album_of(p):
+    """همه‌ی اسلایدها در یک تصویر (album.jpg از tools/album.py مخزن marketing) برای پیام‌رسان بی آلبوم؛
+    None اگر نیست، یا اسلایدها پس از ساختنش عوض شده‌اند (اثر اسلایدها در توضیح JPEG است)."""
+    s = p.get('_slides') or []
+    if p.get('_video') or len(s) < 2:
+        return None
+    path = os.path.join(os.path.dirname(s[0]), 'album.jpg')
+    if not os.path.exists(path):
+        log(f'no album.jpg: {p["id"]}, slides go one by one')
+        return None
+    h = hashlib.sha256()
+    for f in s:
+        with open(f, 'rb') as fh:
+            h.update(fh.read())
+    with open(path, 'rb') as fh:
+        if f'slides:{h.hexdigest()[:24]}'.encode() in fh.read(4096):
+            return path
+    log(f'::warning::album.jpg is stale: {p["id"]}, slides go one by one')
+    return None
+
+
+def eitaa_send(chat, p, caption, one=False):
+    """خروجی مثل bale_send. ایتایار آلبوم ندارد: با one (config → eitaa.album = "one") همه‌ی اسلایدها در یک تصویر،
+    وگرنه هر تصویر یک sendFile و متن زیر اولی؛ ریلز یک فایل ویدیو."""
     chat = str(chat)
     name = p['id'].split('-', 3)[-1]
     files = ([(p['_video'], f'forwardyar-{name}.mp4')] if p.get('_video') else
              [(s, f'forwardyar-{name}-{i + 1}.jpg') for i, s in enumerate(p['_slides'][:10])])
+    album = album_of(p) if one else None
+    if album:
+        files = [(album, f'forwardyar-{name}.jpg')]
     ids = []
     for i, f in enumerate(files):
         try:
@@ -518,7 +543,7 @@ def eitaa_send(chat, p, caption):
                 raise
             return ids, 'photos', f'تصویر {i + 1} از {len(files)} نرفت: {str(e)[:120]}'
         ids.append((m or {}).get('message_id'))
-    return ids, ('video' if p.get('_video') else 'photo' if len(files) == 1 else 'photos'), None
+    return ids, ('video' if p.get('_video') else 'album-one' if album else 'photo' if len(files) == 1 else 'photos'), None
 
 
 # ---------------------------------------------------------------- محتوا
@@ -895,12 +920,13 @@ def mirror(name, state, cfg, posts, review, links):
         chat = chk.get('id') or channel
         send = bale_send
     elif name == 'eitaa':
-        chat, send = channel, eitaa_send  # بی getChat: همان شناسه‌ی config
+        one = mcfg.get('album') == 'one'
+        chat, send = channel, lambda c, p, cap: eitaa_send(c, p, cap, one)  # بی getChat: همان شناسه‌ی config
     else:
         chat = chk.get('chat_id') or channel
         mode = mcfg.get('mode', 'text')
         if mode == 'host':
-            return rubika_host(state, posts, review, links, since, chat, channel, mcfg.get('buttons'))
+            return rubika_host(state, posts, review, links, since, chat, channel, mcfg)
         send = lambda c, p, cap: rubika_send(c, p, cap, mode)  # noqa: E731
     for p in sorted(posts, key=lambda q: q['_at']):
         st = state['posts'].get(p['id'])
@@ -945,7 +971,7 @@ def mirror(name, state, cfg, posts, review, links):
             refresh_control(review, p, st)
 
 
-def rubika_host(state, posts, review, links, since, chat, channel, buttons=None):
+def rubika_host(state, posts, review, links, since, chat, channel, mcfg):
     """config → rubika.mode = "host": سرور بارگذاری روبیکا از GitHub در دسترس نیست (آزموده 2026-12-20)،
     پس این‌جا فقط «کار» گذاشته می‌شود (posts.<id>.rubika_job: متن ساده، فایل‌ها، مهلت) و
     host/rubika-relay.php روی هاست ایران می‌فرستد و نتیجه را در state/rubika-host.json می‌نویسد؛
@@ -964,13 +990,16 @@ def rubika_host(state, posts, review, links, since, chat, channel, buttons=None)
             else:
                 files = ([{'path': os.path.relpath(p['_video'], ROOT), 'kind': 'Video'}] if p.get('_video') else
                          [{'path': os.path.relpath(f, ROOT), 'kind': 'Image'} for f in p['_slides']])
+                album = album_of(p) if mcfg.get('album') == 'one' else None  # روبیکا آلبوم ندارد
+                if album:
+                    files = [{'path': os.path.relpath(album, ROOT), 'kind': 'Image'}]
                 st['rubika_job'] = {'chat': chat, 'channel': channel, 'version': st.get('version', 1),
                                     'text': bale_text(fill_links(p['telegram']['text'], links)), 'files': files,
                                     'published_at': pub.isoformat(),
                                     'deadline': (pub + dt.timedelta(hours=BALE_LATE_HOURS)).isoformat()}
-                parts = plain_parts(store_parts(p, links, buttons))
+                parts = plain_parts(store_parts(p, links, mcfg.get('buttons')))
                 if parts:  # رله‌ی قدیمی هاست این‌ها را نمی‌خواند و همان text با لینک را می‌فرستد
-                    st['rubika_job'].update(caption=parts['single' if is_single(p) else 'album'], cta=parts['cta'],
+                    st['rubika_job'].update(caption=parts['single' if len(files) == 1 else 'album'], cta=parts['cta'],
                                             links=parts['links'], buttons=parts['buttons'])
                 if st.get('rubika_retry'):
                     st['rubika_job']['retry'] = st['rubika_retry']

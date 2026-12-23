@@ -397,7 +397,7 @@
         88
       ],
       "control_id": 89,
-      "control_sig": "fefe13964e79",
+      "control_sig": "6741d7c44f53",
       "by": "گروه تأیید",
       "error": null,
       "ig_auto": {
@@ -427,45 +427,12 @@
         "mode": "album+buttons",
         "at": "2026-12-23T18:10:02.756875+00:00"
       },
-      "rubika_job": {
-        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
-        "channel": "@forwardyar",
-        "version": 1,
-        "text": "پیامکها به Gmail خودتون، با رمز برنامه 📧\n\nفرواردیار ایمیل رو مستقیم از گوشی و از حساب خودتون میفرسته. برای Gmail یه «رمز برنامه» (App Password) لازمه:\n\n1️⃣ تایید دومرحله ای حساب گوگل رو روشن کنید\n2️⃣ صفحه App passwords رو باز کنید\n3️⃣ یه رمز ۱۶ حرفی بسازید و کپی کنید\n4️⃣ تو فرواردیار بچسبونید و «ایمیل آزمایشی» رو بزنید\n\n🔒 رمز برنامه روی گوشی خودتون رمزنگاری میشه. این رمز رو برای هیچ کس نفرستید.\nراهنمای گام به گام و ویدیو داخل برنامه هست.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
-        "files": [
-          {
-            "path": "content/posts/2026-12-23-p12-gmail/slide-1.jpg",
-            "kind": "Image"
-          },
-          {
-            "path": "content/posts/2026-12-23-p12-gmail/slide-2.jpg",
-            "kind": "Image"
-          },
-          {
-            "path": "content/posts/2026-12-23-p12-gmail/slide-3.jpg",
-            "kind": "Image"
-          }
-        ],
-        "published_at": "2026-12-23T18:09:59.133601+00:00",
-        "deadline": "2026-12-25T18:09:59.133601+00:00",
-        "caption": "پیامکها به Gmail خودتون، با رمز برنامه 📧\n\nفرواردیار ایمیل رو مستقیم از گوشی و از حساب خودتون میفرسته. برای Gmail یه «رمز برنامه» (App Password) لازمه:\n\n1️⃣ تایید دومرحله ای حساب گوگل رو روشن کنید\n2️⃣ صفحه App passwords رو باز کنید\n3️⃣ یه رمز ۱۶ حرفی بسازید و کپی کنید\n4️⃣ تو فرواردیار بچسبونید و «ایمیل آزمایشی» رو بزنید\n\n🔒 رمز برنامه روی گوشی خودتون رمزنگاری میشه. این رمز رو برای هیچ کس نفرستید.\nراهنمای گام به گام و ویدیو داخل برنامه هست.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
-        "cta": "⬇️ دانلود با دوره آزمایشی رایگان:",
-        "links": "کافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
-        "buttons": [
-          {
-            "text": "کافه بازار",
-            "url": "https://cafebazaar.ir/app/ir.forwardyar.app"
-          },
-          {
-            "text": "مایکت",
-            "url": "https://myket.ir/app/ir.forwardyar.app"
-          }
-        ]
-      },
       "rubika": {
-        "status": "queued",
-        "via": "host",
-        "at": "2026-12-23T18:10:03.259923+00:00"
+        "status": "failed",
+        "tries": 3,
+        "error": "بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
+        "at": "2026-12-23T22:20:35+03:30",
+        "via": "host"
       },
       "eitaa": {
         "status": "published",

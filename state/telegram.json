@@ -242,7 +242,7 @@
         77
       ],
       "control_id": 78,
-      "control_sig": "4a067788dc21",
+      "control_sig": "51d374ae5cdd",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-20T20:30:00+03:30",
@@ -258,12 +258,10 @@
       ],
       "published_at": "2026-12-20T16:30:19.338920+00:00",
       "bale": {
-        "status": "published",
-        "ids": [
-          90
-        ],
-        "mode": "photo",
-        "at": "2026-12-20T16:30:21.914848+00:00"
+        "status": "unknown",
+        "error": "sendPhoto: network: URLError",
+        "at": "2026-12-23T17:40:51.188841+00:00",
+        "resend": "1405-10-02"
       },
       "rubika": {
         "status": "published",
@@ -292,7 +290,7 @@
         80
       ],
       "control_id": 81,
-      "control_sig": "6d24e4ea1c6e",
+      "control_sig": "e7df6ae3eccd",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-21T17:30:00+03:30",
@@ -308,12 +306,10 @@
       ],
       "published_at": "2026-12-21T13:30:22.993712+00:00",
       "bale": {
-        "status": "published",
-        "ids": [
-          97
-        ],
-        "mode": "photo",
-        "at": "2026-12-21T13:30:24.797109+00:00"
+        "status": "unknown",
+        "error": "sendPhoto: network: URLError",
+        "at": "2026-12-23T17:42:54.204708+00:00",
+        "resend": "1405-10-02"
       },
       "rubika": {
         "status": "published",
@@ -342,7 +338,7 @@
         83
       ],
       "control_id": 84,
-      "control_sig": "93de9ca22eba",
+      "control_sig": "e13c699fa0ed",
       "by": "گروه تأیید",
       "error": null,
       "ig_auto": {
@@ -358,12 +354,10 @@
       ],
       "published_at": "2026-12-22T16:30:19.905161+00:00",
       "bale": {
-        "status": "published",
-        "ids": [
-          103
-        ],
-        "mode": "photo",
-        "at": "2026-12-22T16:30:21.612193+00:00"
+        "status": "unknown",
+        "error": "sendPhoto: network: URLError",
+        "at": "2026-12-23T17:45:35.322664+00:00",
+        "resend": "1405-10-02"
       },
       "rubika": {
         "status": "published",
@@ -394,9 +388,9 @@
         88
       ],
       "control_id": 89,
-      "control_sig": "b5f115da4859",
+      "control_sig": "3cc6832de5f6",
       "by": "گروه تأیید",
-      "error": null,
+      "error": "sendMediaGroup: Forbidden: bot is not a member of the channel chat",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-23T20:30:00+03:30",

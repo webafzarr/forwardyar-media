@@ -1,0 +1,36 @@
+name: check-bots
+on:
+  push:
+    paths: ['.github/workflows/check-bots.yml']
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # فقط getMe (بی ارسال)؛ خروجی فقط درست یا نادرست بودن نام ربات و زمان پاسخ
+      - env:
+          TG: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          BL: ${{ secrets.BALE_BOT_TOKEN }}
+          RB: ${{ secrets.RUBIKA_BOT_TOKEN }}
+          EI: ${{ secrets.EITAAYAR_TOKEN }}
+        run: |
+          python3 - <<'P'
+          import json, os, time, urllib.request, urllib.error
+          from concurrent.futures import ThreadPoolExecutor
+          def call(name, url, want):
+              t = time.time()
+              try:
+                  req = urllib.request.Request(url, data=b'{}', headers={'Content-Type': 'application/json'})
+                  with urllib.request.urlopen(req, timeout=40) as r: d = json.load(r)
+              except urllib.error.HTTPError as e: return f'{name}: HTTP {e.code} {time.time()-t:.1f}s'
+              except Exception as e: return f'{name}: {type(e).__name__} {type(getattr(e, "reason", e)).__name__} {time.time()-t:.1f}s'
+              u = d.get('result') or (d.get('data') or {}).get('bot') or {}
+              return f'{name}: ok={d.get("ok", d.get("status"))} expected_bot={None if want is None else str(u.get("username")).lower() == want} {time.time()-t:.1f}s'
+          E = os.environ
+          jobs = [('telegram', f'https://api.telegram.org/bot{E["TG"]}/getMe', 'forwardyarbot'),
+                  ('rubika', f'https://botapi.rubika.ir/v3/{E["RB"]}/getMe', 'forwaryarbot'),
+                  ('eitaa', f'https://eitaayar.ir/api/{E["EI"]}/getMe', None)] + [(f'bale#{i}', f'https://tapi.bale.ai/bot{E["BL"]}/getMe', 'forwardyarbot') for i in (1, 2)]
+          with ThreadPoolExecutor(6) as ex:
+              for r in ex.map(lambda j: call(*j), jobs): print('RESULT', r)
+          P

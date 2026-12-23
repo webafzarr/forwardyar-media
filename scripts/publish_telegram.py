@@ -133,6 +133,11 @@ class TgError(Exception):
     pass
 
 
+class NotSent(TgError):
+    """اتصال پیش از کامل رفتن درخواست قطع شد (URLError یعنی خطا در connect یا فرستادن بدنه، نه در گرفتن پاسخ)،
+    پس چیزی منتشر نشده و اجرای بعدی می‌تواند دوباره بفرستد."""
+
+
 MIME = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.mp4': 'video/mp4'}
 
 
@@ -213,7 +218,9 @@ def bale(method, params=None, files=None):
             res = json.loads(e.read().decode('utf-8'))
         except Exception:
             res = {'ok': False, 'description': f'HTTP {e.code}'}
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+    except urllib.error.URLError as e:
+        raise NotSent(f'{method}: network: {type(e.reason).__name__}')
+    except (OSError, ValueError, http.client.HTTPException) as e:
         # توکن در نشانی است؛ فقط نوع خطا گزارش می‌شود
         raise BaleUnknown(f'{method}: network: {type(e).__name__}')
     if res.get('ok'):
@@ -262,6 +269,8 @@ def bale_media(chat, p, caption, kb=None):
         ms = bale('sendMediaGroup', {'chat_id': chat, 'media': media}, files)
         ms = ms if isinstance(ms, list) else [ms]
         return [m['message_id'] for m in ms], 'album', None, ms[0]
+    except NotSent:
+        raise
     except TgError as e:  # پاسخ قطعی خطا: آلبوم نرفته؛ تصویرها یکی‌یکی (متن زیر اولی)
         log(f'bale album failed ({e}); sending photos one by one')
     ids = []
@@ -289,6 +298,8 @@ def bale_send(chat, p, caption, parts=None):
     if is_single(p):
         try:
             ids, how, note, m = bale_media(chat, p, parts['single'], kb)
+        except NotSent:
+            raise
         except TgError as e:  # پاسخ قطعی: چیزی نرفته
             log(f'bale buttons rejected ({e}); sending with text links')
             ids, how, note, _ = bale_media(chat, p, caption)
@@ -456,7 +467,9 @@ def eitaa(method, params=None, files=None):
             res = json.loads(e.read().decode('utf-8'))
         except Exception:
             res = {'ok': False, 'description': f'HTTP {e.code}'}
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+    except urllib.error.URLError as e:
+        raise NotSent(f'{method}: network: {type(e.reason).__name__}')
+    except (OSError, ValueError, http.client.HTTPException) as e:
         raise BaleUnknown(f'{method}: network: {type(e).__name__}')  # توکن در نشانی است؛ فقط نوع خطا
     if res.get('ok'):
         return res.get('result')
@@ -991,6 +1004,14 @@ def run(state):
     by_id = {p['id']: p for p in posts}
     review = tcfg.get('review_chat_id') or state.get('review_chat_id')
     approvers = set(tcfg.get('approvers') or [])
+
+    # توکن ربات دیگر: پیام‌های آن ربات نباید خوانده (و مصرف) شود
+    want = str(tcfg.get('bot') or '').lower()
+    if want and str((tg('getMe') or {}).get('username') or '').lower() != want:
+        log(f'::error::TELEGRAM_BOT_TOKEN belongs to another bot, expected @{want}; Telegram is skipped')
+        for name in ('bale', 'rubika', 'eitaa'):
+            mirror(name, state, cfg, posts, None, links)
+        return 1
 
     # ۱) پیام‌ها و دکمه‌ها
     updates = tg('getUpdates', {'offset': state.get('offset', 0), 'timeout': 0,

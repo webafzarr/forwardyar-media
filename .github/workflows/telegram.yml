@@ -1,0 +1,41 @@
+# پیش‌نمایش پست‌ها در گروه تأیید و انتشار پست‌های تأییدشده سر ساعت در کانال‌ها.
+# فقط push روی main، اجرای دستی و زمان‌بندی؛ هیچ رویداد pull request در کار نیست، پس Secrets به کد دیگران نمی‌رسد.
+name: telegram
+on:
+  schedule:
+    - cron: '2,12,22,32,42,52 * * * *'
+  push:
+    branches: [main]
+    paths: ['content/posts/**', 'config/publish.json', 'scripts/publish_telegram.py', '.github/workflows/telegram.yml']
+  workflow_dispatch:
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          BALE_BOT_TOKEN: ${{ secrets.BALE_BOT_TOKEN }}
+          RUBIKA_BOT_TOKEN: ${{ secrets.RUBIKA_BOT_TOKEN }}
+          EITAAYAR_TOKEN: ${{ secrets.EITAAYAR_TOKEN }}
+        run: python3 scripts/publish_telegram.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "forwardyar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "state: telegram $(date -u +%FT%RZ)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

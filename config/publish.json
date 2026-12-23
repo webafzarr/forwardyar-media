@@ -1,0 +1,57 @@
+{
+  "_comment": "تنظیمات ربات انتشار. توضیح هر گزینه در docstring و توضیح‌های scripts/publish_telegram.py. هیچ توکنی این‌جا نیست.",
+  "telegram": {
+    "enabled": true,
+    "channel": "@forwardyar",
+    "buttons": "on",
+    "review_chat_id": null,
+    "approvers": [],
+    "auto_approve": false,
+    "approve": {
+      "2026-12-12-p02-two-phones": 1,
+      "2026-12-25-r01-intro": 1,
+      "2026-12-24-p17-v15": 1,
+      "2026-12-29-p16-before-install": 1,
+      "2026-12-30-p18-save-test": 1,
+      "2026-12-31-r02-email": 1
+    },
+    "edit_published": {
+      "2026-12-11-p01-intro": "1405-09-24",
+      "2026-12-12-p02-two-phones": "1405-09-24",
+      "2026-12-14-p03-shop": "1405-09-24"
+    }
+  },
+  "links": {
+    "BAZAAR": "https://cafebazaar.ir/app/ir.forwardyar.app",
+    "MYKET": "https://myket.ir/app/ir.forwardyar.app",
+    "verified": true,
+    "SITE": "https://forwardyar.ir"
+  },
+  "instagram": {
+    "mode": "metricool"
+  },
+  "bale": {
+    "enabled": true,
+    "channel": "@forwardyar",
+    "since": "2026-12-20T00:00:00+03:30",
+    "buttons": "on",
+    "resend": {
+      "2026-12-20-p09-school": "1405-10-02",
+      "2026-12-21-p10-yalda": "1405-10-02",
+      "2026-12-22-p11-dual-sim": "1405-10-02"
+    },
+    "recheck": "1405-10-02"
+  },
+  "rubika": {
+    "enabled": true,
+    "channel": "@forwardyar",
+    "since": "2026-12-20T00:00:00+03:30",
+    "mode": "host",
+    "buttons": "both"
+  },
+  "eitaa": {
+    "enabled": true,
+    "channel": "forwardyar",
+    "since": "2026-12-20T00:00:00+03:30"
+  }
+}

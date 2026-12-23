@@ -26,10 +26,10 @@
             "at": "2026-12-22T20:30:09+03:30"
         },
         "2026-12-23-p12-gmail": {
-            "status": "error",
-            "tries": 2,
+            "status": "failed",
+            "tries": 3,
             "error": "بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
-            "at": "2026-12-23T22:10:24+03:30"
+            "at": "2026-12-23T22:20:35+03:30"
         }
     },
     "last_test": {
@@ -37,5 +37,5 @@
         "ok": false,
         "php": "8.1.34"
     },
-    "updated_at": "2026-12-23T22:10:24+03:30"
+    "updated_at": "2026-12-23T22:20:35+03:30"
 }

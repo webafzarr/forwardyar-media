@@ -290,7 +290,8 @@ def bale_send(chat, p, caption, parts=None):
 
     با parts (plain_parts) لینک فروشگاه‌ها دکمه می‌شود: زیر خود تصویر یا ویدیو، و برای آلبوم در پیام جدا.
     شکل ارسال: «+buttons» = بله دکمه را در پاسخ برگرداند؛ «+both» = برنگرداند، پس لینک متنی هم گذاشته شد؛
-    «+links» = دکمه را قطعی رد کرد و فقط لینک متنی رفت."""
+    «+links» = دکمه را قطعی رد کرد و فقط لینک متنی رفت؛
+    «+buttons-seen» = برنگرداند، ولی config → bale.buttons_seen روشن است، پس لینک متنی گذاشته نشد."""
     chat = str(chat)
     if not parts:
         return bale_media(chat, p, caption)[:3]
@@ -306,6 +307,8 @@ def bale_send(chat, p, caption, parts=None):
             return ids, how + '+links', note
         if m.get('reply_markup'):
             return ids, how + '+buttons', note
+        if parts.get('seen'):  # کاربر دکمه را در کانال دیده؛ لینک متنی تکراری لازم نیست
+            return ids, how + '+buttons-seen', note
         if parts['single'] != parts['full']:
             try:
                 bale('editMessageCaption', {'chat_id': chat, 'message_id': ids[0], 'caption': parts['full'], **kb})
@@ -918,6 +921,8 @@ def mirror(name, state, cfg, posts, review, links):
             text = bale_text(fill_links(p['telegram']['text'], links))
             # ایتایار دکمه ندارد (دیده نشده)؛ آن‌جا همان لینک متنی می‌ماند
             parts = plain_parts(store_parts(p, links, mcfg.get('buttons'))) if name == 'bale' else None
+            if parts:
+                parts['seen'] = bool(mcfg.get('buttons_seen'))
             ids, how, note = send(chat, p, text, parts) if parts else send(chat, p, text)
             st[name] = {'status': 'partial' if note else 'published', 'ids': ids, 'mode': how,
                         'at': now().isoformat(), **({'note': note} if note else {}), **mark}

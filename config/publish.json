@@ -36,6 +36,7 @@
     "channel": "@forwardyar",
     "since": "2026-12-20T00:00:00+03:30",
     "buttons": "on",
+    "buttons_seen": true,
     "resend": {
       "2026-12-20-p09-school": "1405-10-02b",
       "2026-12-21-p10-yalda": "1405-10-02b",

@@ -477,19 +477,16 @@
       }
     },
     "2026-12-26-p13-bank-default": {
-      "status": "approved",
-      "hash": "9f3d4abe2de5306b",
-      "version": 1,
+      "status": "pending",
+      "hash": "d9ffdb6fe859c0e8",
+      "version": 2,
       "preview_ids": [
-        106,
-        107,
-        108,
-        109
+        165,
+        166,
+        167
       ],
-      "control_id": 110,
-      "control_sig": "324646e164e5",
-      "by": "گروه تأیید",
-      "error": null,
+      "control_id": 168,
+      "control_sig": "37d8bf6a4acf",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-26T20:30:00+03:30",

@@ -19,47 +19,18 @@
   },
   "slides": [
     {
-      "type": "statement",
-      "icon": "lock",
-      "tone": "orange",
-      "kicker": "اعتماد",
-      "headline": "چرا پیامک بانکی شما<br><b>پیش فرض</b> فوروارد نمیشه؟",
+      "headline": "چرا پیامک بانکی<br><b style='white-space:nowrap'>پیش فرض فوروارد نمیشه؟</b>",
+      "size": 87,
       "sub": "چون کد یکبارمصرف کلید حساب شماست",
-      "size": 72,
-      "facts": [
-        {
-          "icon": "lock",
-          "html": "پیامکهای بانکی و رمز یکبارمصرف <b>پیش فرض</b> فوروارد نمیشن"
-        },
-        {
-          "html": "فقط اگه خودتون بعد از دیدن هشدار روشنش کنید"
-        }
-      ]
-    },
-    {
-      "type": "steps",
-      "kicker": "بدونید",
-      "headline": "<b>۳ نکته</b> برای خیال راحت",
-      "items": [
-        {
-          "title": "تشخیص خودکاره",
-          "desc": "ممکنه همه موارد رو نشناسه؛ قانون رو برای فرستنده مشخص بسازید"
-        },
-        {
-          "title": "متن پیامکها روی گوشی خودتون میمونه",
-          "desc": "به سرور فرواردیار نمیره"
-        },
-        {
-          "title": "کد و رمزتون رو برای هیچ کس نفرستید",
-          "desc": "حتی اگه خودش رو پشتیبانی معرفی کنه"
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "headline": "فوروارد پیامک،<br>با خیال راحت",
-      "sub": "دانلود از کافه بازار و مایکت",
-      "pill": "دوره آزمایشی رایگان با همه امکانات"
+      "html": "<style>.pt{position:absolute;left:60px;right:60px;bottom:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pt div{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);border-radius:34px;padding:26px 14px 28px;text-align:center}.pt svg{width:54px;height:54px;display:block;margin:0 auto 12px}.pt b{display:block;font-size:35px;line-height:1.5;font-weight:700;white-space:nowrap}.pt p{font-size:27px;line-height:1.6;color:#D5E3F6}</style><div class='pt'><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><path d='M16.200 16.200L21 21M8 11l2.200 2.200L14 9.500'/></svg><b>تشخیص خودکاره</b><p>برای فرستنده مشخص<br>قانون بسازید</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='2.500' width='12' height='19' rx='3'/><path d='M10.500 18.500h3'/></svg><b>روی گوشی میمونه</b><p>متن پیامکها به سرور<br>فرواردیار نمیره</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M5.800 5.800l12.400 12.400'/></svg><b>به هیچ کس ندید</b><p>حتی اگه خودش رو<br>پشتیبانی معرفی کنه</p></div></div>"
     }
-  ]
+  ],
+  "studio": {
+    "scene": "p13-one"
+  },
+  "reel": {
+    "only": "instagram",
+    "music": "musics/always-be.mp3",
+    "studio": "studio/reels/r03-bank"
+  }
 }

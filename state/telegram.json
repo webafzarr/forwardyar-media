@@ -605,15 +605,15 @@
         144
       ],
       "control_id": 145,
-      "control_sig": "0c465dc53e81",
+      "control_sig": "910200fd9ce2",
       "by": "گروه تأیید",
       "error": null,
       "chat_approved": 1,
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-24T13:00:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-22T07:50:09+00:00",
+        "status": "published",
+        "at": "2026-12-24T13:45:01+00:00",
         "metricool_id": "479956847",
         "uuid": "-2112782799398418816"
       },

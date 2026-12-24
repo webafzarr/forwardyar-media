@@ -453,7 +453,7 @@
       }
     },
     "2026-12-24-p04-rule-steps": {
-      "status": "approved",
+      "status": "published",
       "hash": "42e02cefe4a275a7",
       "version": 1,
       "preview_ids": [
@@ -464,7 +464,7 @@
         94
       ],
       "control_id": 95,
-      "control_sig": "9eb7dd4e44ad",
+      "control_sig": "1a1936ea57d3",
       "by": "گروه تأیید",
       "error": null,
       "ig_auto": {
@@ -474,6 +474,54 @@
         "at": "2026-12-19T07:40:23+00:00",
         "metricool_id": "475583997",
         "uuid": "-5216792181821128169"
+      },
+      "published_ids": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "published_at": "2026-12-24T16:30:18.803907+00:00",
+      "buttons": "message",
+      "bale": {
+        "status": "published",
+        "ids": [
+          131,
+          132,
+          133,
+          134,
+          135
+        ],
+        "mode": "album+buttons",
+        "at": "2026-12-24T16:30:22.440800+00:00"
+      },
+      "rubika_job": {
+        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
+        "channel": "@forwardyar",
+        "version": 1,
+        "text": "ساخت قانون فوروارد در ۴ قدم 👇\n\n1️⃣ قالب: یه قالب آماده، مثلا «یک فرستنده خاص» یا «همه پیامکها به ایمیل»، یا از صفر\n2️⃣ از کی؟ شماره، سرشماره یا نام فرستنده، یا همه فرستنده ها\n3️⃣ به کجا؟ خودکار به ایمیل یا ربات بله، روبیکا یا تلگرام خودتون؛ پیامک به شماره دیگه با یه لمس شما\n4️⃣ نام و خلاصه: یه اسم بذارید؛ شرط کلمه اختیاریه\n\nآخر کار «ذخیره و آزمایش» رو بزنید ✅\nوضعیت هر ارسال تو تاریخچه هست: «ارسال شد»، «ناموفق» با دلیل، یا «در صف».\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "files": [
+          {
+            "path": "content/posts/2026-12-24-p04-rule-steps/album.jpg",
+            "kind": "Image"
+          }
+        ],
+        "published_at": "2026-12-24T16:30:18.803907+00:00",
+        "deadline": "2026-12-26T16:30:18.803907+00:00"
+      },
+      "rubika": {
+        "status": "queued",
+        "via": "host",
+        "at": "2026-12-24T16:30:22.937561+00:00"
+      },
+      "eitaa": {
+        "status": "published",
+        "ids": [
+          188983969
+        ],
+        "mode": "album-one",
+        "at": "2026-12-24T16:30:25.455502+00:00"
       }
     },
     "2026-12-26-p13-bank-default": {

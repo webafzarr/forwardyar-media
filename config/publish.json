@@ -46,6 +46,7 @@
   },
   "rubika": {
     "enabled": true,
+    "album": "one",
     "channel": "@forwardyar",
     "since": "2026-12-20T00:00:00+03:30",
     "mode": "host",
@@ -54,6 +55,7 @@
   },
   "eitaa": {
     "enabled": true,
+    "album": "one",
     "channel": "forwardyar",
     "since": "2026-12-20T00:00:00+03:30"
   }

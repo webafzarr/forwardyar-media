@@ -571,7 +571,13 @@ def load_posts():
             with open(s, 'rb') as f:
                 h.update(f.read())
         p['_dir'], p['_slides'], p['_hash'] = d, slides, h.hexdigest()[:16]
-        p['_video'], p['_thumb'] = video, thumb
+        # "reel": {"only": "instagram"}: کانال‌ها عکس (slide-1.jpg) می‌گیرند و ویدیو فقط مال اینستاگرام است
+        split = bool(video) and p['reel'].get('only') == 'instagram'
+        if split and not slides:
+            log(f'skip {p["id"]}: no rendered slides')
+            continue
+        p['_ig_video'], p['_thumb'] = video, thumb
+        p['_video'] = None if split else video
         p['_at'] = parse_time(p['telegram']['publish_at'])
         posts.append(p)
     return posts
@@ -727,7 +733,7 @@ def control_text(p, st):
         'published': '📢 منتشر شد',
         'expired': '⌛️ زمانش گذشت و منتشر نشد',
     }.get(st['status'], st['status'])
-    lines = [f'<b>{html.escape(p["id"])}</b>' + (' · 🎬 ریلز' if p.get('_video') else ''),
+    lines = [f'<b>{html.escape(p["id"])}</b>' + (' · 🎬 ریلز' if p.get('_video') else ' · 🖼 عکس کانال‌ها + 🎬 ریلز اینستاگرام' if p.get('_ig_video') else ''),
              f'ستون: {html.escape(p.get("pillar", "-"))}',
              f'انتشار تلگرام: {fa_when(p["_at"])}']
     if p.get('instagram'):
@@ -832,14 +838,14 @@ def send_ig_package(review, p, st, note=None):
         '۳. در اینستاگرام پست بسازید، کپشن را بچسبانید و در صفحه‌ی آخر با «زمان‌بندی» برای همین ساعت تنظیم کنید.',
         '۴. دکمه‌ی «گذاشتم» زیر کپشن را بزنید.',
     ])
-    if p.get('_video'):  # ریلز: خود فایل mp4 (بی‌فشرده‌سازی تلگرام)
+    if p.get('_ig_video'):  # ریلز: خود فایل mp4 (بی‌فشرده‌سازی تلگرام)
         head = '\n'.join([f'📦 بسته‌ی اینستاگرام (ریلز): {p["id"]}', f'زمان: {fa_when(ig_at)}', *([note] if note else []), '',
                           '۱. این ویدیو را در گالری ذخیره کنید.',
                           '۲. پیام بعدی کپشن است: نگه دارید و «کپی» را بزنید.',
                           '۳. در اینستاگرام Reel بسازید، ویدیو را انتخاب کنید (آهنگش داخل خود ویدیوست)، کپشن را بچسبانید و برای همین ساعت زمان‌بندی کنید.',
                           '۴. دکمه‌ی «گذاشتم» زیر کپشن را بزنید.'])
         m = tg('sendDocument', {'chat_id': str(review), 'caption': head},
-               {'document': (p['_video'], f'forwardyar-{name}.mp4')})
+               {'document': (p['_ig_video'], f'forwardyar-{name}.mp4')})
         ids = [m['message_id']]
         slides = []
     files = {f'f{i}': (s, f'forwardyar-{name}-{i + 1}.jpg') for i, s in enumerate(slides)}
@@ -1200,6 +1206,8 @@ def run(state):
         try:
             cap = fill_links(p['telegram']['text'], links, preview=True)
             st['preview_ids'], _ = send_post(review, p, cap, store_parts(p, links, tcfg.get('buttons')))
+            if p.get('_ig_video') and not p.get('_video'):  # ریلز اینستاگرام همان پست، زیر عکس کانال‌ها
+                st['preview_ids'] += send_post(review, {**p, '_video': p['_ig_video']}, '🎬 ریلز اینستاگرام همین پست')[0]
             if p.get('instagram'):
                 ig = p['instagram']['caption'] + '\n\n' + ' '.join(p['instagram'].get('hashtags', []))
                 m = tg('sendMessage', {'chat_id': str(review), 'text': '📸 کپشن اینستاگرام:\n\n' + ig[:3900]})

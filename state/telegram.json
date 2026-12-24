@@ -477,7 +477,7 @@
       }
     },
     "2026-12-26-p13-bank-default": {
-      "status": "pending",
+      "status": "approved",
       "hash": "d9ffdb6fe859c0e8",
       "version": 2,
       "preview_ids": [
@@ -486,7 +486,7 @@
         167
       ],
       "control_id": 168,
-      "control_sig": "37d8bf6a4acf",
+      "control_sig": "c0aed8818fe5",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-26T20:30:00+03:30",
@@ -494,7 +494,10 @@
         "at": "2026-12-19T11:16:40+00:00",
         "metricool_id": "475745187",
         "uuid": "5375585148119957605"
-      }
+      },
+      "chat_approved": 2,
+      "by": "کاربر (در گفت‌وگو با Claude)",
+      "error": null
     },
     "2026-12-25-r01-intro": {
       "status": "approved",

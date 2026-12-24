@@ -397,14 +397,14 @@
         88
       ],
       "control_id": 89,
-      "control_sig": "6aaf00299155",
+      "control_sig": "f43e6f2bdf8b",
       "by": "گروه تأیید",
       "error": null,
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-23T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-19T07:39:55+00:00",
+        "status": "published",
+        "at": "2026-12-24T07:18:54+00:00",
         "metricool_id": "475583764",
         "uuid": "4417175806699849965"
       },

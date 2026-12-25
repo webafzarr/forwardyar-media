@@ -546,7 +546,7 @@
         114
       ],
       "control_id": 115,
-      "control_sig": "84f59c79cc0d",
+      "control_sig": "8acff51e9b18",
       "by": "گروه تأیید",
       "error": null,
       "chat_approved": 1,
@@ -571,25 +571,11 @@
         "mode": "video+buttons-seen",
         "at": "2026-12-25T16:31:44.383620+00:00"
       },
-      "rubika_job": {
-        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
-        "channel": "@forwardyar",
-        "version": 1,
-        "text": "پیامک مهم میاد و دیر میبینیدش؟ 📩\n\nفرواردیار پیامکهای مهم رو خودکار میفرسته به ایمیل یا ربات بله، روبیکا یا تلگرام خودتون.\n\n۳ قدم تا اولین فوروارد:\n1️⃣ قانون بسازید: پیامک از کی، به کجا\n2️⃣ مقصد رو وصل کنید\n3️⃣ فوروارد رو روشن کنید\n\n🔒 متن پیامکها روی گوشی خودتون میمونه و به سرور فرواردیار نمیره.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
-        "files": [
-          {
-            "path": "content/posts/2026-12-25-r01-intro/reel.mp4",
-            "kind": "Video"
-          }
-        ],
-        "published_at": "2026-12-25T16:31:39.989308+00:00",
-        "deadline": "2026-12-27T16:31:39.989308+00:00"
-      },
       "rubika": {
-        "status": "error",
-        "tries": 11,
+        "status": "failed",
+        "tries": 12,
         "error": "reel.mp4 (1 از 1): بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
-        "at": "2026-12-25T21:52:20+03:30",
+        "at": "2026-12-25T22:01:03+03:30",
         "via": "host"
       },
       "eitaa": {

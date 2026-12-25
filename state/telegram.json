@@ -587,9 +587,9 @@
       },
       "rubika": {
         "status": "error",
-        "tries": 2,
+        "tries": 5,
         "error": "reel.mp4 (1 از 1): بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
-        "at": "2026-12-25T20:21:27+03:30",
+        "at": "2026-12-25T20:51:12+03:30",
         "via": "host"
       },
       "eitaa": {

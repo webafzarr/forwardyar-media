@@ -538,7 +538,7 @@
       "error": null
     },
     "2026-12-25-r01-intro": {
-      "status": "approved",
+      "status": "published",
       "hash": "953c4a9655a31b40",
       "version": 1,
       "preview_ids": [
@@ -546,7 +546,7 @@
         114
       ],
       "control_id": 115,
-      "control_sig": "f09d3dab3655",
+      "control_sig": "37da3dc2b246",
       "by": "گروه تأیید",
       "error": null,
       "chat_approved": 1,
@@ -557,6 +557,46 @@
         "at": "2026-12-19T11:16:13+00:00",
         "metricool_id": "475744852",
         "uuid": "1310666656860884236"
+      },
+      "published_ids": [
+        47
+      ],
+      "published_at": "2026-12-25T16:31:39.989308+00:00",
+      "buttons": "inline",
+      "bale": {
+        "status": "published",
+        "ids": [
+          152
+        ],
+        "mode": "video+buttons-seen",
+        "at": "2026-12-25T16:31:44.383620+00:00"
+      },
+      "rubika_job": {
+        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
+        "channel": "@forwardyar",
+        "version": 1,
+        "text": "پیامک مهم میاد و دیر میبینیدش؟ 📩\n\nفرواردیار پیامکهای مهم رو خودکار میفرسته به ایمیل یا ربات بله، روبیکا یا تلگرام خودتون.\n\n۳ قدم تا اولین فوروارد:\n1️⃣ قانون بسازید: پیامک از کی، به کجا\n2️⃣ مقصد رو وصل کنید\n3️⃣ فوروارد رو روشن کنید\n\n🔒 متن پیامکها روی گوشی خودتون میمونه و به سرور فرواردیار نمیره.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "files": [
+          {
+            "path": "content/posts/2026-12-25-r01-intro/reel.mp4",
+            "kind": "Video"
+          }
+        ],
+        "published_at": "2026-12-25T16:31:39.989308+00:00",
+        "deadline": "2026-12-27T16:31:39.989308+00:00"
+      },
+      "rubika": {
+        "status": "queued",
+        "via": "host",
+        "at": "2026-12-25T16:31:44.936043+00:00"
+      },
+      "eitaa": {
+        "status": "published",
+        "ids": [
+          189143746
+        ],
+        "mode": "video",
+        "at": "2026-12-25T16:31:50.064396+00:00"
       }
     },
     "2026-12-27-p14-multi-dest": {

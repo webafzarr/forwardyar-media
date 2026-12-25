@@ -55,10 +55,10 @@
             "at": "2026-12-24T12:40:33+03:30"
         },
         "2026-12-25-r01-intro": {
-            "status": "error",
-            "tries": 11,
+            "status": "failed",
+            "tries": 12,
             "error": "reel.mp4 (1 از 1): بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
-            "at": "2026-12-25T21:52:20+03:30"
+            "at": "2026-12-25T22:01:03+03:30"
         }
     },
     "last_test": {
@@ -66,5 +66,5 @@
         "ok": false,
         "php": "8.1.34"
     },
-    "updated_at": "2026-12-25T21:52:20+03:30"
+    "updated_at": "2026-12-25T22:01:03+03:30"
 }

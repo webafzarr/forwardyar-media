@@ -546,7 +546,7 @@
         114
       ],
       "control_id": 115,
-      "control_sig": "37da3dc2b246",
+      "control_sig": "84f59c79cc0d",
       "by": "گروه تأیید",
       "error": null,
       "chat_approved": 1,
@@ -586,9 +586,11 @@
         "deadline": "2026-12-27T16:31:39.989308+00:00"
       },
       "rubika": {
-        "status": "queued",
-        "via": "host",
-        "at": "2026-12-25T16:31:44.936043+00:00"
+        "status": "error",
+        "tries": 1,
+        "error": "reel.mp4 (1 از 1): بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
+        "at": "2026-12-25T20:12:19+03:30",
+        "via": "host"
       },
       "eitaa": {
         "status": "published",

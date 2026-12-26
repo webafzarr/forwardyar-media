@@ -546,15 +546,15 @@
         114
       ],
       "control_id": 115,
-      "control_sig": "8acff51e9b18",
+      "control_sig": "af2c271be445",
       "by": "گروه تأیید",
       "error": null,
       "chat_approved": 1,
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-25T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-19T11:16:13+00:00",
+        "status": "published",
+        "at": "2026-12-26T07:18:45+00:00",
         "metricool_id": "475744852",
         "uuid": "1310666656860884236"
       },

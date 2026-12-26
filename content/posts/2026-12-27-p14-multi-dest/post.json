@@ -4,13 +4,13 @@
   "pillar": "کاربرد",
   "instagram": {
     "publish_at": "2026-12-27T20:30:00+03:30",
-    "caption": "یه پیامک، چند نفر باید ببینن؟ لازم نیست چند تا قانون بسازید 👥\n\nتو فرواردیار، تو قدم «به کجا؟» میتونید یک یا چند راه رو با هم انتخاب کنید. مثلا پیامک سفارش تازه:\n📨 به ایمیل مدیر\n🤖 و همزمان به گروه همکارها در بله\n\n✅ ربات بله، روبیکا یا تلگرام رو خودتون میسازید؛ راهنمای سه قدمی داخل برنامه هست\n✅ هر گیرنده (همکار یا گروه) یه بار ربات رو شروع میکنه و شما تو برنامه تاییدش میکنید\n✅ با «ذخیره و آزمایش» پیش نمایش پیامی که به مقصد میرسه رو میبینید\n\nدانلود از کافه بازار و مایکت، لینک در بیو 👆",
+    "caption": "حسابدار استخدام شد، پیک پیامکی شد 🏃\n\nپیامک سفارش میاد رو گوشی یه نفر و همون یه نفر باید همه رو خبر کنه؟ تو فرواردیار یه قانون میسازید و پیامک سفارش هم میره به ایمیل مدیر، هم به گروه همکارها در بله.\n\n✅ تو قدم «به کجا؟» یک یا چند راه رو با هم انتخاب کنید\n✅ ربات بله، روبیکا یا تلگرام رو خودتون میسازید؛ راهنمای سه قدمی داخل برنامه هست\n✅ هر گیرنده یه بار ربات رو شروع میکنه و شما تو برنامه تاییدش میکنید\n\nاین کلیپ رو برای همکاری بفرستید که همیشه خبر رسون شرکته 👇\n\nدانلود از کافه بازار و مایکت، لینک در بیو 👆",
     "hashtags": [
       "#فرواردیار",
       "#فوروارد_پیامک",
       "#کسب_و_کار",
       "#پیامک_به_ایمیل",
-      "#ابزار_اندروید"
+      "#طنز"
     ]
   },
   "telegram": {
@@ -19,42 +19,18 @@
   },
   "slides": [
     {
-      "type": "flow",
-      "kicker": "برای کسب و کار",
-      "headline": "یک قانون،<br><b>چند مقصد</b>",
-      "sms": {
-        "from": "سامانه سفارش",
-        "text": "سفارش تازه به شماره ۲۰۴۸ ثبت شد."
-      },
-      "dests": [
-        {
-          "kind": "mail",
-          "name": "ایمیل مدیر",
-          "detail": "manager@example.com"
-        },
-        {
-          "kind": "bot",
-          "name": "گروه همکارها در بله",
-          "detail": "با ربات خودتون"
-        }
-      ]
-    },
-    {
-      "type": "steps",
-      "kicker": "چطور؟",
-      "headline": "<b>۳ قدم</b> تا چند مقصد",
-      "items": [
-        {"title": "از کی؟", "desc": "فرستنده رو انتخاب کنید؛ مثلا «سامانه سفارش»"},
-        {"title": "به کجا؟", "desc": "یک یا چند راه رو لمس کنید: ایمیل، بله، روبیکا یا تلگرام"},
-        {"title": "ذخیره و آزمایش", "desc": "پیش نمایش پیامی که به مقصد میرسه رو ببینید"}
-      ],
-      "note": "هر گیرنده یه بار ربات رو شروع میکنه و شما تو برنامه تاییدش میکنید"
-    },
-    {
-      "type": "cta",
-      "headline": "یه پیامک،<br>به همه کسایی که لازمه",
-      "sub": "دانلود از کافه بازار و مایکت",
-      "pill": "دوره آزمایشی رایگان با همه امکانات"
+      "headline": "یک پیامک<br><b style='white-space:nowrap'>چند مقصد، یک قانون</b>",
+      "size": 87,
+      "sub": "هم گروه همکارها، هم ایمیل مدیر",
+      "html": "<style>.pt{position:absolute;left:60px;right:60px;bottom:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pt div{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);border-radius:34px;padding:26px 14px 28px;text-align:center}.pt svg{width:54px;height:54px;display:block;margin:0 auto 12px}.pt b{display:block;font-size:35px;line-height:1.5;font-weight:700;white-space:nowrap}.pt p{font-size:27px;line-height:1.6;color:#D5E3F6}</style><div class='pt'><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h6M11 12c4 0 3-6 7-6M11 12c4 0 3 6 7 6'/><circle cx='20' cy='6' r='1.600'/><circle cx='20' cy='18' r='1.600'/></svg><b>یک یا چند راه</b><p>تو قدم «به کجا؟»<br>با هم انتخاب کنید</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><rect x='4.500' y='8' width='15' height='11' rx='3.500'/><path d='M12 8V4.500M9 13h.01M15 13h.01'/></svg><b>ربات خودتون</b><p>بله، روبیکا یا تلگرام<br>با راهنمای سه قدمی</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z'/><circle cx='12' cy='12' r='2.800'/></svg><b>ذخیره و آزمایش</b><p>پیش نمایش پیام رو<br>همونجا ببینید</p></div></div>"
     }
-  ]
+  ],
+  "studio": {
+    "scene": "p14-one"
+  },
+  "reel": {
+    "only": "instagram",
+    "music": "musics/always-be.mp3",
+    "studio": "studio/reels/r04-courier"
+  }
 }

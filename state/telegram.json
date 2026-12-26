@@ -597,13 +597,13 @@
         173
       ],
       "control_id": 174,
-      "control_sig": "35ad342be57d",
+      "control_sig": "7db47fa06f61",
       "ig_auto": {
-        "version": 1,
+        "version": 2,
         "scheduled_for": "2026-12-27T20:30:00+03:30",
         "status": "scheduled",
-        "at": "2026-12-21T06:39:11+00:00",
-        "metricool_id": "477985853",
+        "at": "2026-12-26T15:31:30+00:00",
+        "metricool_id": "486905518",
         "uuid": "-2547931659505220870"
       },
       "by": "گروه تأیید",

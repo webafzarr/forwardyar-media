@@ -996,6 +996,10 @@ def rubika_host(state, posts, review, links, since, chat, channel, mcfg):
             else:
                 files = ([{'path': os.path.relpath(p['_video'], ROOT), 'kind': 'Video'}] if p.get('_video') else
                          [{'path': os.path.relpath(f, ROOT), 'kind': 'Image'} for f in p['_slides']])
+                cover = os.path.join(os.path.dirname(p['_video']), 'reel-cover.jpg') if p.get('_video') else ''
+                if cover and mcfg.get('video') == 'cover' and os.path.exists(cover):
+                    # روبیکا بارگذاری ویدیو را رد کرد (SERVER_ERROR در هر ۱۲ اجرا، 2026-12-25)؛ جلد با همان متن می‌رود
+                    files = [{'path': os.path.relpath(cover, ROOT), 'kind': 'Image'}]
                 album = album_of(p) if mcfg.get('album') == 'one' else None  # روبیکا آلبوم ندارد
                 if album:
                     files = [{'path': os.path.relpath(album, ROOT), 'kind': 'Image'}]

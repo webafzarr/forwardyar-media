@@ -515,7 +515,7 @@
       }
     },
     "2026-12-26-p13-bank-default": {
-      "status": "approved",
+      "status": "published",
       "hash": "d9ffdb6fe859c0e8",
       "version": 2,
       "preview_ids": [
@@ -524,7 +524,7 @@
         167
       ],
       "control_id": 168,
-      "control_sig": "bf9997577df9",
+      "control_sig": "a68c6b09ce8d",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-26T20:30:00+03:30",
@@ -535,7 +535,47 @@
       },
       "chat_approved": 2,
       "by": "کاربر (در گفت‌وگو با Claude)",
-      "error": null
+      "error": null,
+      "published_ids": [
+        48
+      ],
+      "published_at": "2026-12-26T16:30:18.676797+00:00",
+      "buttons": "inline",
+      "bale": {
+        "status": "published",
+        "ids": [
+          164
+        ],
+        "mode": "photo+buttons-seen",
+        "at": "2026-12-26T16:30:20.907855+00:00"
+      },
+      "rubika_job": {
+        "chat": "c0ELPrd040027beb23b1b7285e448dd2",
+        "channel": "@forwardyar",
+        "version": 2,
+        "text": "چرا پیامک بانکی شما پیش فرض فوروارد نمیشه؟ 🔒\n\nکد یکبارمصرف و پیامک بانکی کلید حساب شماست. برای همین تو فرواردیار، پیامکهای بانکی و رمزهای یکبارمصرف به طور پیش فرض فوروارد نمیشن؛ فقط اگه خودتون بعد از دیدن هشدار روشنش کنید.\n\nℹ️ تشخیص این پیامکها خودکاره و ممکنه همه موارد رو نشناسه؛ قانونهاتون رو تا جای ممکن برای فرستنده های مشخص بسازید.\n✅ متن پیامکها، قانونها و تاریخچه فقط روی گوشی خودتون میمونه و به سرور فرواردیار نمیره.\n⛔️ کد، رمز یا رمز برنامه تون رو برای هیچ کس نفرستید، حتی اگه خودش رو پشتیبانی معرفی کنه.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\nکافه بازار: https://cafebazaar.ir/app/ir.forwardyar.app\nمایکت: https://myket.ir/app/ir.forwardyar.app",
+        "files": [
+          {
+            "path": "content/posts/2026-12-26-p13-bank-default/slide-1.jpg",
+            "kind": "Image"
+          }
+        ],
+        "published_at": "2026-12-26T16:30:18.676797+00:00",
+        "deadline": "2026-12-28T16:30:18.676797+00:00"
+      },
+      "rubika": {
+        "status": "queued",
+        "via": "host",
+        "at": "2026-12-26T16:30:21.410388+00:00"
+      },
+      "eitaa": {
+        "status": "published",
+        "ids": [
+          189335638
+        ],
+        "mode": "photo",
+        "at": "2026-12-26T16:30:24.020257+00:00"
+      }
     },
     "2026-12-25-r01-intro": {
       "status": "published",

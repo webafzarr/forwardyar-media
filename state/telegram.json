@@ -1,5 +1,5 @@
 {
-  "offset": 635517765,
+  "offset": 635517767,
   "review_chat_id": -5288735148,
   "chats": {
     "-5288735148": {
@@ -588,7 +588,7 @@
       }
     },
     "2026-12-27-p14-multi-dest": {
-      "status": "pending",
+      "status": "approved",
       "hash": "d336d31321bfb91a",
       "version": 2,
       "preview_ids": [
@@ -597,7 +597,7 @@
         173
       ],
       "control_id": 174,
-      "control_sig": "b57236d8e094",
+      "control_sig": "35ad342be57d",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-27T20:30:00+03:30",
@@ -605,7 +605,10 @@
         "at": "2026-12-21T06:39:11+00:00",
         "metricool_id": "477985853",
         "uuid": "-2547931659505220870"
-      }
+      },
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     },
     "2026-12-28-p15-history": {
       "status": "approved",
@@ -756,14 +759,16 @@
       }
     },
     "2027-01-02-p19-shared-line": {
-      "status": "pending",
+      "status": "approved",
       "hash": "e456e443aef34895",
       "version": 1,
       "preview_ids": [
         169
       ],
       "control_id": 170,
-      "control_sig": "60ac40538d8d"
+      "control_sig": "c7c4f3f0371c",
+      "by": "گروه تأیید",
+      "error": null
     }
   },
   "channel_ok": true,

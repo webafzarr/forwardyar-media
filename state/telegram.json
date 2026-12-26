@@ -588,19 +588,16 @@
       }
     },
     "2026-12-27-p14-multi-dest": {
-      "status": "approved",
-      "hash": "4384aaafe8713335",
-      "version": 1,
+      "status": "pending",
+      "hash": "d336d31321bfb91a",
+      "version": 2,
       "preview_ids": [
-        118,
-        119,
-        120,
-        121
+        171,
+        172,
+        173
       ],
-      "control_id": 122,
-      "control_sig": "5c253bb36c6c",
-      "by": "گروه تأیید",
-      "error": null,
+      "control_id": 174,
+      "control_sig": "b57236d8e094",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-27T20:30:00+03:30",

@@ -664,7 +664,7 @@
       "chat_approved": 2
     },
     "2026-12-29-p16-before-install": {
-      "status": "pending",
+      "status": "approved",
       "hash": "4ecd13f480632a5e",
       "version": 3,
       "preview_ids": [
@@ -673,7 +673,7 @@
         197
       ],
       "control_id": 198,
-      "control_sig": "916a1e4cd25f",
+      "control_sig": "1d817bf07c0d",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
@@ -681,7 +681,10 @@
         "at": "2026-12-27T04:58:30+00:00",
         "metricool_id": "487722909",
         "uuid": "2473988272979592178"
-      }
+      },
+      "chat_approved": 3,
+      "by": "کاربر (در گفت‌وگو با Claude)",
+      "error": null
     },
     "2026-12-24-p17-v15": {
       "status": "published",

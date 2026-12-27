@@ -1,5 +1,5 @@
 {
-  "offset": 635517767,
+  "offset": 635517769,
   "review_chat_id": -5288735148,
   "chats": {
     "-5288735148": {
@@ -524,12 +524,12 @@
         167
       ],
       "control_id": 168,
-      "control_sig": "9a2133b176ac",
+      "control_sig": "c856752ee294",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-26T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-24T17:34:36+00:00",
+        "status": "published",
+        "at": "2026-12-27T04:59:23+00:00",
         "metricool_id": "484549706",
         "uuid": "5375585148119957605"
       },
@@ -641,7 +641,7 @@
       "chat_approved": 2
     },
     "2026-12-28-p15-history": {
-      "status": "pending",
+      "status": "approved",
       "hash": "bd911cb2b4d2be01",
       "version": 2,
       "preview_ids": [
@@ -650,18 +650,21 @@
         181
       ],
       "control_id": 182,
-      "control_sig": "dcd4e7559b09",
+      "control_sig": "d417a3bce297",
       "ig_auto": {
-        "version": 1,
+        "version": 2,
         "scheduled_for": "2026-12-28T20:30:00+03:30",
         "status": "scheduled",
-        "at": "2026-12-22T05:09:33+00:00",
-        "metricool_id": "479819732",
+        "at": "2026-12-27T04:58:30+00:00",
+        "metricool_id": "487722838",
         "uuid": "-3470347295567166181"
-      }
+      },
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     },
     "2026-12-29-p16-before-install": {
-      "status": "pending",
+      "status": "approved",
       "hash": "743f644e8494c2b7",
       "version": 2,
       "preview_ids": [
@@ -670,15 +673,18 @@
         185
       ],
       "control_id": 186,
-      "control_sig": "79d012b5ba1d",
+      "control_sig": "c85eb93ddd3a",
       "ig_auto": {
-        "version": 1,
+        "version": 2,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
         "status": "scheduled",
-        "at": "2026-12-22T07:50:09+00:00",
-        "metricool_id": "479956905",
+        "at": "2026-12-27T04:58:30+00:00",
+        "metricool_id": "487722909",
         "uuid": "2473988272979592178"
-      }
+      },
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     },
     "2026-12-24-p17-v15": {
       "status": "published",

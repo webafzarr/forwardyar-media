@@ -664,16 +664,16 @@
       "chat_approved": 2
     },
     "2026-12-29-p16-before-install": {
-      "status": "approved",
-      "hash": "743f644e8494c2b7",
-      "version": 2,
+      "status": "pending",
+      "hash": "4ecd13f480632a5e",
+      "version": 3,
       "preview_ids": [
-        183,
-        184,
-        185
+        195,
+        196,
+        197
       ],
-      "control_id": 186,
-      "control_sig": "c85eb93ddd3a",
+      "control_id": 198,
+      "control_sig": "916a1e4cd25f",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
@@ -681,10 +681,7 @@
         "at": "2026-12-27T04:58:30+00:00",
         "metricool_id": "487722909",
         "uuid": "2473988272979592178"
-      },
-      "by": "گروه تأیید",
-      "error": null,
-      "chat_approved": 2
+      }
     },
     "2026-12-24-p17-v15": {
       "status": "published",

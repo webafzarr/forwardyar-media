@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-03-p20-free-trial",
+  "date": "2027-01-03",
+  "pillar": "فراخوان",
+  "telegram": {
+    "publish_at": "2027-01-03T20:00:00+03:30",
+    "text": "<b>اول امتحان کنید، بعد تصمیم بگیرید</b> 🎁\n\nفرواردیار دوره آزمایشی رایگان داره و تو این دوره همه امکانات بازه؛ هیچ بخشی قفل نیست.\n\n۱. از کافه بازار یا مایکت نصب کنید\n۲. با شماره موبایل وارد بشید؛ دوره رایگان از همونجا شروع میشه\n۳. اولین قانون رو بسازید: از کی، به کجا (ایمیل، بله، روبیکا یا تلگرام)\n۴. با «ذخیره و آزمایش» یه پیام آزمایشی بفرستید و نتیجه رو ببینید\n\n✅ اشتراک تمدید خودکار نداره؛ بعد از دوره، اگر خواستید خودتون از داخل برنامه میخرید\n✅ یادآورها و یادآوری تولد، حتی بدون اشتراک هم رایگانه\n\n⬇️ دانلود با دوره آزمایشی رایگان:\n<a href=\"{{BAZAAR}}\">کافه بازار</a>  |  <a href=\"{{MYKET}}\">مایکت</a>"
+  },
+  "slides": [
+    {
+      "headline": "اول امتحان کنید،<br><b>بعد تصمیم بگیرید</b>",
+      "size": 96,
+      "html": "<style>.pt{position:absolute;left:52px;right:52px;bottom:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pt div{background:#0B3478;border:2px solid rgba(255,255,255,.18);border-radius:32px;padding:20px 10px 22px;text-align:center}.pt svg{width:48px;height:48px;display:block;margin:0 auto 8px}.pt b{display:block;font-size:34px;line-height:1.5;font-weight:700;white-space:nowrap}.pt p{font-size:26px;line-height:1.55;color:#D5E3F6}.gp{position:absolute;left:150px;right:150px;top:424px;background:#fff;color:#0A2547;border-radius:40px;padding:24px 34px 26px;box-shadow:0 26px 60px rgba(0,16,50,.35);transform:rotate(-1.000deg)}.gp:after{content:'';position:absolute;bottom:-26px;left:46%;border:16px solid transparent;border-top:28px solid #fff;border-bottom:0}.gp header{display:flex;align-items:center;gap:20px;margin-bottom:12px}.gp header img{width:70px;height:70px}.gp header b{font-size:37px;font-weight:700;line-height:1.35}.gp header small{display:block;font-size:25px;font-weight:500;color:#5B6B88}.gp p{background:#E9F1FC;border-radius:24px 24px 6px 24px;padding:16px 24px;font-size:32px;line-height:1.6}</style><style>.gp ul{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}.gp li{background:#E9F1FC;border-radius:20px;padding:11px 18px;font-size:29px;font-weight:600;line-height:1.5;white-space:nowrap}.gp li:before{content:'✓';color:#1F9D58;font-weight:800;margin-left:10px}.gp h3{font-size:37px;font-weight:700;line-height:1.35;margin:0 0 14px;text-align:center}</style><div class='gp'><h3>تو دوره رایگان، همه امکانات بازه</h3><ul><li>ارسال به ایمیل</li><li>گروه بله یا روبیکا</li><li>قانون و فیلتر</li><li>تاریخچه ارسالها</li></ul></div><div class='pt'><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3.500v11M7.500 10.500L12 15l4.500-4.500M4.500 20h15'/></svg><b>نصب کنید</b><p>از کافه بازار<br>یا مایکت</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='2.500' width='12' height='19' rx='3'/><path d='M10 12l1.700 1.700L14.500 10.500'/></svg><b>وارد بشید</b><p>با شماره موبایل؛<br>دوره همونجا شروع میشه</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M20 11a8 8 0 10-2.300 6M20 5v6h-6M4 4l16 16'/></svg><b>تمدید خودکار نداره</b><p>بعدش هم تصمیم<br>با خودتونه</p></div></div>"
+    }
+  ],
+  "studio": {
+    "scene": "p20-one"
+  }
+}

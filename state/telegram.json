@@ -796,6 +796,16 @@
       "control_sig": "c7c4f3f0371c",
       "by": "گروه تأیید",
       "error": null
+    },
+    "2027-01-03-p20-free-trial": {
+      "status": "pending",
+      "hash": "458d3e3355a2eb00",
+      "version": 1,
+      "preview_ids": [
+        191
+      ],
+      "control_id": 192,
+      "control_sig": "f09073552b6e"
     }
   },
   "channel_ok": true,

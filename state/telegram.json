@@ -1,5 +1,5 @@
 {
-  "offset": 635517769,
+  "offset": 635517770,
   "review_chat_id": -5288735148,
   "chats": {
     "-5288735148": {
@@ -798,14 +798,16 @@
       "error": null
     },
     "2027-01-03-p20-free-trial": {
-      "status": "pending",
+      "status": "approved",
       "hash": "458d3e3355a2eb00",
       "version": 1,
       "preview_ids": [
         191
       ],
       "control_id": 192,
-      "control_sig": "f09073552b6e"
+      "control_sig": "12a08c09c017",
+      "by": "گروه تأیید",
+      "error": null
     }
   },
   "channel_ok": true,

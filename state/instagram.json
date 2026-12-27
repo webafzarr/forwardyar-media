@@ -115,8 +115,8 @@
     "2026-12-26-p13-bank-default": {
       "version": 2,
       "scheduled_for": "2026-12-26T20:30:00+03:30",
-      "status": "scheduled",
-      "at": "2026-12-24T17:34:36+00:00",
+      "status": "published",
+      "at": "2026-12-27T04:59:23+00:00",
       "metricool_id": "484549706",
       "uuid": "5375585148119957605"
     },

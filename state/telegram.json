@@ -641,19 +641,16 @@
       "chat_approved": 2
     },
     "2026-12-28-p15-history": {
-      "status": "approved",
-      "hash": "8b3543895045c476",
-      "version": 1,
+      "status": "pending",
+      "hash": "bd911cb2b4d2be01",
+      "version": 2,
       "preview_ids": [
-        126,
-        127,
-        128,
-        129
+        179,
+        180,
+        181
       ],
-      "control_id": 130,
-      "control_sig": "d91466a60abb",
-      "by": "گروه تأیید",
-      "error": null,
+      "control_id": 182,
+      "control_sig": "dcd4e7559b09",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-28T20:30:00+03:30",
@@ -664,22 +661,16 @@
       }
     },
     "2026-12-29-p16-before-install": {
-      "status": "approved",
-      "hash": "7ac11f18dcb7728b",
-      "version": 1,
+      "status": "pending",
+      "hash": "743f644e8494c2b7",
+      "version": 2,
       "preview_ids": [
-        133,
-        134,
-        135,
-        136,
-        137,
-        138
+        183,
+        184,
+        185
       ],
-      "control_id": 139,
-      "control_sig": "6217311ef0de",
-      "by": "گروه تأیید",
-      "error": null,
-      "chat_approved": 1,
+      "control_id": 186,
+      "control_sig": "79d012b5ba1d",
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-29T20:30:00+03:30",

@@ -627,7 +627,7 @@
         173
       ],
       "control_id": 174,
-      "control_sig": "093f2bfc9337",
+      "control_sig": "c98fbe4c282c",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-27T20:30:00+03:30",
@@ -667,9 +667,11 @@
         "deadline": "2026-12-29T16:30:26.865199+00:00"
       },
       "rubika": {
-        "status": "queued",
-        "via": "host",
-        "at": "2026-12-27T16:30:29.822807+00:00"
+        "status": "error",
+        "tries": 2,
+        "error": "slide-1.jpg (1 از 1): بارگذاری در messengerg2f1.rubika.ir: file_id نیامد (HTTP 200, SERVER_ERROR)",
+        "at": "2026-12-27T20:20:51+03:30",
+        "via": "host"
       },
       "eitaa": {
         "status": "published",

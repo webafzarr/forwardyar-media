@@ -848,6 +848,16 @@
       ],
       "control_id": 200,
       "control_sig": "930c3aa2e64b"
+    },
+    "2027-01-05-p22-no-auto-renew": {
+      "status": "pending",
+      "hash": "dcd2657ca9b5818d",
+      "version": 1,
+      "preview_ids": [
+        201
+      ],
+      "control_id": 202,
+      "control_sig": "ad9b1e260638"
     }
   },
   "channel_ok": true,

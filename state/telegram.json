@@ -838,6 +838,16 @@
       "control_sig": "12a08c09c017",
       "by": "گروه تأیید",
       "error": null
+    },
+    "2027-01-04-p21-lock": {
+      "status": "pending",
+      "hash": "509904dca0627d1b",
+      "version": 1,
+      "preview_ids": [
+        199
+      ],
+      "control_id": 200,
+      "control_sig": "930c3aa2e64b"
     }
   },
   "channel_ok": true,

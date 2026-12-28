@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-05-p22-no-auto-renew",
+  "date": "2027-01-05",
+  "pillar": "فراخوان",
+  "telegram": {
+    "publish_at": "2027-01-05T20:00:00+03:30",
+    "text": "<b>برنامه ای که بی خبر از حسابتون پول برنمیداره</b> 👌\n\nاشتراک فرواردیار <b>تمدید خودکار نداره</b>. یعنی هیچ وقت خودش خرید نمیکنه و پولی کم نمیشه، مگر اینکه خودتون از داخل برنامه بخرید.\n\n• <b>قبلش خبر میده:</b> از سه روز مونده به پایان، روی گوشی یادآوری میاد\n• <b>روزها نمیسوزه:</b> اگر زودتر تمدید کنید، روزهای تازه به آخر اشتراک فعلی اضافه میشه\n• <b>تمدید نکردید؟</b> فقط فوروارد پیامکها متوقف میشه تا دوباره بخواید\n• <b>یادآورها و یادآوری تولد:</b> رایگان، حتی بدون اشتراک\n• <b>همه امکانات تو همه مدتها بازه:</b> یک ماهه و یک ساله فرقی تو امکانات ندارن\n\nوضعیت و روزهای باقیمونده همیشه تو صفحه «حساب کاربری» هست.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\n<a href=\"{{BAZAAR}}\">کافه بازار</a>  |  <a href=\"{{MYKET}}\">مایکت</a>"
+  },
+  "slides": [
+    {
+      "headline": "بی خبر تمدید نمیشه<br><b>خرید فقط با خودتون</b>",
+      "size": 96,
+      "html": "<style>.pt{position:absolute;left:52px;right:52px;bottom:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pt div{background:#0B3478;border:2px solid rgba(255,255,255,.18);border-radius:32px;padding:20px 10px 22px;text-align:center}.pt svg{width:48px;height:48px;display:block;margin:0 auto 8px}.pt b{display:block;font-size:33px;line-height:1.5;font-weight:700;white-space:nowrap}.pt p{font-size:26px;line-height:1.55;color:#D5E3F6}.rn{position:absolute;left:220px;right:220px;top:436px;background:#fff;color:#0A2547;border-radius:40px;padding:26px 32px;display:flex;align-items:center;gap:26px;box-shadow:0 26px 60px rgba(0,16,50,.35);transform:rotate(-1.200deg)}.rn .ic{width:96px;height:96px;flex:none;border-radius:30px;background:#0F5CB8;display:grid;place-items:center}.rn .ic svg{width:56px;height:56px}.rn b{font-size:40px;font-weight:800;line-height:1.5;white-space:nowrap}.rn p{font-size:30px;line-height:1.5;color:#5B6B88}</style><div class='rn'><div class='ic'><svg viewBox='0 0 24 24' fill='none' stroke='#fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M6 16.500V11a6 6 0 0112 0v5.500l1.500 2h-15zM10 21h4'/></svg></div><div><b>۳ روز تا پایان اشتراک</b><p>تمدید فقط با خرید خودتون</p></div></div><div class='pt'><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M6 16.500V11a6 6 0 0112 0v5.500l1.500 2h-15zM10 21h4'/></svg><b>قبلش خبر میده</b><p>از ۳ روز مونده،<br>روی گوشی خودتون</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><rect x='3.500' y='5' width='17' height='15.500' rx='3'/><path d='M8 2.500v4M16 2.500v4M12 10v6M9 13h6'/></svg><b>روزها نمیسوزه</b><p>تمدید زودتر، به آخر<br>اشتراک اضافه میشه</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M12 7v5l3.500 2'/></svg><b>یادآورها رایگانه</b><p>حتی وقتی اشتراک<br>ندارید</p></div></div>"
+    }
+  ],
+  "studio": {
+    "scene": "p22-one"
+  }
+}

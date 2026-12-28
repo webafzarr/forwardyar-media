@@ -694,16 +694,16 @@
       "chat_approved": 2
     },
     "2026-12-29-p16-before-install": {
-      "status": "approved",
-      "hash": "4ecd13f480632a5e",
-      "version": 3,
+      "status": "pending",
+      "hash": "d5fa6a7111b64fcd",
+      "version": 4,
       "preview_ids": [
-        195,
-        196,
-        197
+        207,
+        208,
+        209
       ],
-      "control_id": 198,
-      "control_sig": "5d89291b5650",
+      "control_id": 210,
+      "control_sig": "4eddc6011ce4",
       "ig_auto": {
         "version": 3,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
@@ -711,10 +711,7 @@
         "at": "2026-12-28T05:34:57+00:00",
         "metricool_id": "489351592",
         "uuid": "2473988272979592178"
-      },
-      "chat_approved": 3,
-      "by": "کاربر (در گفت‌وگو با Claude)",
-      "error": null
+      }
     },
     "2026-12-24-p17-v15": {
       "status": "published",
@@ -816,16 +813,16 @@
       }
     },
     "2027-01-02-p19-shared-line": {
-      "status": "approved",
-      "hash": "e456e443aef34895",
-      "version": 1,
+      "status": "pending",
+      "hash": "b94e40e2710833bc",
+      "version": 2,
       "preview_ids": [
-        169
+        211,
+        212,
+        213
       ],
-      "control_id": 170,
-      "control_sig": "c7c4f3f0371c",
-      "by": "گروه تأیید",
-      "error": null
+      "control_id": 214,
+      "control_sig": "3c8fbb27a1a5"
     },
     "2027-01-03-p20-free-trial": {
       "status": "approved",

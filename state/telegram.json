@@ -1,5 +1,5 @@
 {
-  "offset": 635517772,
+  "offset": 635517774,
   "review_chat_id": -5288735148,
   "chats": {
     "-5288735148": {
@@ -694,7 +694,7 @@
       "chat_approved": 2
     },
     "2026-12-29-p16-before-install": {
-      "status": "pending",
+      "status": "approved",
       "hash": "d5fa6a7111b64fcd",
       "version": 4,
       "preview_ids": [
@@ -703,7 +703,7 @@
         209
       ],
       "control_id": 210,
-      "control_sig": "4eddc6011ce4",
+      "control_sig": "43481d64c0bb",
       "ig_auto": {
         "version": 3,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
@@ -711,7 +711,10 @@
         "at": "2026-12-28T05:34:57+00:00",
         "metricool_id": "489351592",
         "uuid": "2473988272979592178"
-      }
+      },
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 4
     },
     "2026-12-24-p17-v15": {
       "status": "published",
@@ -813,7 +816,7 @@
       }
     },
     "2027-01-02-p19-shared-line": {
-      "status": "pending",
+      "status": "approved",
       "hash": "b94e40e2710833bc",
       "version": 2,
       "preview_ids": [
@@ -822,7 +825,10 @@
         213
       ],
       "control_id": 214,
-      "control_sig": "3c8fbb27a1a5"
+      "control_sig": "b35ef04c8fd0",
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     },
     "2027-01-03-p20-free-trial": {
       "status": "approved",

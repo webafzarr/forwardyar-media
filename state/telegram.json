@@ -627,12 +627,12 @@
         173
       ],
       "control_id": 174,
-      "control_sig": "c96110b48537",
+      "control_sig": "a124e73fb2bd",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-27T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-26T15:31:30+00:00",
+        "status": "published",
+        "at": "2026-12-28T05:35:09+00:00",
         "metricool_id": "486905518",
         "uuid": "-2547931659505220870"
       },
@@ -703,13 +703,13 @@
         197
       ],
       "control_id": 198,
-      "control_sig": "1d817bf07c0d",
+      "control_sig": "5d89291b5650",
       "ig_auto": {
-        "version": 2,
+        "version": 3,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
         "status": "scheduled",
-        "at": "2026-12-27T04:58:30+00:00",
-        "metricool_id": "487722909",
+        "at": "2026-12-28T05:34:57+00:00",
+        "metricool_id": "489351592",
         "uuid": "2473988272979592178"
       },
       "chat_approved": 3,

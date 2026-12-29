@@ -881,28 +881,28 @@
       "error": null
     },
     "2027-01-04-p21-lock": {
-      "status": "approved",
-      "hash": "509904dca0627d1b",
-      "version": 1,
+      "status": "pending",
+      "hash": "4150b13ebd9c421a",
+      "version": 2,
       "preview_ids": [
-        199
+        219,
+        220,
+        221
       ],
-      "control_id": 200,
-      "control_sig": "bbda85157d47",
-      "by": "گروه تأیید",
-      "error": null
+      "control_id": 222,
+      "control_sig": "7a6b7b721a15"
     },
     "2027-01-05-p22-no-auto-renew": {
-      "status": "approved",
-      "hash": "dcd2657ca9b5818d",
-      "version": 1,
+      "status": "pending",
+      "hash": "2a8e79624ccc3ce3",
+      "version": 2,
       "preview_ids": [
-        201
+        223,
+        224,
+        225
       ],
-      "control_id": 202,
-      "control_sig": "a66ce3aa3f03",
-      "by": "گروه تأیید",
-      "error": null
+      "control_id": 226,
+      "control_sig": "65b3ba4262fa"
     }
   },
   "channel_ok": true,

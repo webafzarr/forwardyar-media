@@ -1,5 +1,5 @@
 {
-  "offset": 635517774,
+  "offset": 635517776,
   "review_chat_id": -5288735148,
   "chats": {
     "-5288735148": {
@@ -881,7 +881,7 @@
       "error": null
     },
     "2027-01-04-p21-lock": {
-      "status": "pending",
+      "status": "approved",
       "hash": "4150b13ebd9c421a",
       "version": 2,
       "preview_ids": [
@@ -890,10 +890,13 @@
         221
       ],
       "control_id": 222,
-      "control_sig": "7a6b7b721a15"
+      "control_sig": "6a02744ee7b9",
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     },
     "2027-01-05-p22-no-auto-renew": {
-      "status": "pending",
+      "status": "approved",
       "hash": "2a8e79624ccc3ce3",
       "version": 2,
       "preview_ids": [
@@ -902,7 +905,10 @@
         225
       ],
       "control_id": 226,
-      "control_sig": "65b3ba4262fa"
+      "control_sig": "a5b04350447f",
+      "by": "گروه تأیید",
+      "error": null,
+      "chat_approved": 2
     }
   },
   "channel_ok": true,

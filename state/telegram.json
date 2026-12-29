@@ -680,12 +680,12 @@
         181
       ],
       "control_id": 182,
-      "control_sig": "c3fe2ebafebe",
+      "control_sig": "e045bd7206bf",
       "ig_auto": {
         "version": 2,
         "scheduled_for": "2026-12-28T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-27T04:58:30+00:00",
+        "status": "published",
+        "at": "2026-12-29T05:28:05+00:00",
         "metricool_id": "487722838",
         "uuid": "-3470347295567166181"
       },
@@ -890,10 +890,18 @@
         221
       ],
       "control_id": 222,
-      "control_sig": "6a02744ee7b9",
+      "control_sig": "23ee8b72fc95",
       "by": "گروه تأیید",
       "error": null,
-      "chat_approved": 2
+      "chat_approved": 2,
+      "ig_auto": {
+        "version": 2,
+        "scheduled_for": "2027-01-04T20:30:00+03:30",
+        "status": "scheduled",
+        "at": "2026-12-29T05:28:05+00:00",
+        "metricool_id": "491459068",
+        "uuid": "4741994682292129048"
+      }
     },
     "2027-01-05-p22-no-auto-renew": {
       "status": "approved",
@@ -905,10 +913,18 @@
         225
       ],
       "control_id": 226,
-      "control_sig": "a5b04350447f",
+      "control_sig": "5e2b4dee8b0f",
       "by": "گروه تأیید",
       "error": null,
-      "chat_approved": 2
+      "chat_approved": 2,
+      "ig_auto": {
+        "version": 2,
+        "scheduled_for": "2027-01-05T20:30:00+03:30",
+        "status": "scheduled",
+        "at": "2026-12-29T05:28:05+00:00",
+        "metricool_id": "491459116",
+        "uuid": "-8922679343914135841"
+      }
     }
   },
   "channel_ok": true,

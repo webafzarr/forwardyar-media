@@ -18,7 +18,9 @@
       "2026-12-26-p13-bank-default": 2,
       "2026-12-27-p14-multi-dest": 2,
       "2026-12-28-p15-history": 2,
-      "2027-01-02-p19-shared-line": 2
+      "2027-01-02-p19-shared-line": 2,
+      "2027-01-04-p21-lock": 2,
+      "2027-01-05-p22-no-auto-renew": 2
     },
     "edit_published": {
       "2026-12-11-p01-intro": "1405-09-24",

@@ -147,8 +147,8 @@
     "2026-12-29-p16-before-install": {
       "version": 4,
       "scheduled_for": "2026-12-29T20:30:00+03:30",
-      "status": "scheduled",
-      "at": "2026-12-28T16:13:46+00:00",
+      "status": "published",
+      "at": "2026-12-30T04:11:46+00:00",
       "metricool_id": "490298943",
       "uuid": "2473988272979592178"
     },

@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-07-p24-waybill",
+  "date": "2027-01-07",
+  "pillar": "کاربرد",
+  "instagram": {
+    "publish_at": "2027-01-07T20:30:00+03:30",
+    "caption": "تا حالا برای خوندن یه پیامک، مامان رئیستون شدید؟ 😅\n\nراننده دم دره، شماره بارنامه تو گوشی رئیسه، رئیس هم «در جلسه» است!\n\nراه بی دردسرترش:\n• رئیس روی گوشی خودش یک قانون میسازه: پیامکهای باربری\n• مقصد رو میذاره ربات خودش تو بله، روبیکا یا تلگرام، یا ایمیل\n• همکار یک بار ربات رو شروع میکنه و از اون به بعد پیامک خودش میرسه\n• بقیه پیامکها روی همون گوشی میمونه\n\nاین رو برای همکاری بفرستید که همیشه دنبال یه پیامکه 👇\n\nدانلود از کافه بازار و مایکت، لینک در بیو 👆",
+    "hashtags": [
+      "#فرواردیار",
+      "#فوروارد_پیامک",
+      "#طنز_اداری",
+      "#انیمیشن",
+      "#طنز"
+    ]
+  },
+  "telegram": {
+    "publish_at": "2027-01-07T20:00:00+03:30",
+    "text": "<b>پیامک باربری، خودش برای همکارتون میره</b> 📦\n\nراننده دم دره و شماره بارنامه تو گوشی کسیه که الان جلسه است؟ با یک قانون تو فرواردیار، پیامکهای باربری خودکار به همکاری میرسه که منتظرشونه.\n\n• <b>کدوم پیامک؟</b> فرستنده رو بنویسید تا فقط پیامکهای همون باربری بره\n• <b>به کجا؟</b> ربات خودتون تو بله، روبیکا یا تلگرام، یا ایمیل\n• <b>همکار چی کار کنه؟</b> فقط یک بار ربات رو شروع کنه\n• <b>مطمئن بشیم؟</b> با «ذخیره و آزمایش» یک پیام آزمایشی به همون مقصد میره\n\nبقیه پیامکها روی گوشی خودتون میمونه.\n\n⬇️ دانلود با دوره آزمایشی رایگان:\n<a href=\"{{BAZAAR}}\">کافه بازار</a>  |  <a href=\"{{MYKET}}\">مایکت</a>"
+  },
+  "slides": [
+    {
+      "headline": "شماره بارنامه تو گوشی رئیسه؟<br><b>خودش میرسه به همکار</b>",
+      "size": 73,
+      "html": "<style>.pt{position:absolute;left:52px;right:52px;bottom:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pt div{background:#0B3478;border:2px solid rgba(255,255,255,.18);border-radius:32px;padding:20px 10px 22px;text-align:center}.pt svg{width:48px;height:48px;display:block;margin:0 auto 8px}.pt b{display:block;font-size:31px;line-height:1.5;font-weight:700;white-space:nowrap}.pt p{font-size:26px;line-height:1.55;color:#D5E3F6}</style><div class='pt'><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M4 5h16v11H9l-5 4z'/><path d='M8 9h8M8 12.500h5'/></svg><b>فقط پیامک باربری</b><p>بقیه روی گوشی<br>خودتون میمونه</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><path d='M21 4L3 11l6 2.500L12 20l3-5z'/><path d='M9 13.500L21 4'/></svg><b>میره به ربات خودتون</b><p>بله، روبیکا، تلگرام<br>یا ایمیل</p></div><div><svg viewBox='0 0 24 24' fill='none' stroke='#FFA51F' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='8' r='3.500'/><path d='M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6M16 11l2 2 4-4'/></svg><b>همکار یک بار</b><p>ربات رو شروع میکنه<br>و تمام</p></div></div>"
+    }
+  ],
+  "studio": {
+    "scene": "p24-one"
+  },
+  "reel": {
+    "only": "instagram",
+    "studio": "studio/films/f01-maman"
+  }
+}

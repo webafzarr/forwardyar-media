@@ -980,14 +980,17 @@
       }
     },
     "2027-01-06-p23-quick-tile": {
-      "status": "pending",
+      "status": "approved",
       "hash": "45dab9de3ca3b7f7",
       "version": 1,
       "preview_ids": [
         235
       ],
       "control_id": 236,
-      "control_sig": "922d3cd180fb"
+      "control_sig": "04033fd34acc",
+      "chat_approved": 1,
+      "by": "کاربر (در گفت‌وگو با Claude)",
+      "error": null
     }
   },
   "channel_ok": true,

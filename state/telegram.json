@@ -733,12 +733,12 @@
         209
       ],
       "control_id": 210,
-      "control_sig": "aa8151296821",
+      "control_sig": "aeae3ff257eb",
       "ig_auto": {
         "version": 4,
         "scheduled_for": "2026-12-29T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-28T16:13:46+00:00",
+        "status": "published",
+        "at": "2026-12-30T04:11:46+00:00",
         "metricool_id": "490298943",
         "uuid": "2473988272979592178"
       },
@@ -955,6 +955,18 @@
         "metricool_id": "491459116",
         "uuid": "-8922679343914135841"
       }
+    },
+    "2027-01-07-p24-waybill": {
+      "status": "pending",
+      "hash": "05c5fc5e4d63c4dc",
+      "version": 1,
+      "preview_ids": [
+        231,
+        232,
+        233
+      ],
+      "control_id": 234,
+      "control_sig": "9828932d4a06"
     }
   },
   "channel_ok": true,

@@ -957,7 +957,7 @@
       }
     },
     "2027-01-07-p24-waybill": {
-      "status": "pending",
+      "status": "approved",
       "hash": "05c5fc5e4d63c4dc",
       "version": 1,
       "preview_ids": [
@@ -966,7 +966,10 @@
         233
       ],
       "control_id": 234,
-      "control_sig": "9828932d4a06"
+      "control_sig": "32bf6a5b8e49",
+      "chat_approved": 1,
+      "by": "کاربر (در گفت‌وگو با Claude)",
+      "error": null
     }
   },
   "channel_ok": true,

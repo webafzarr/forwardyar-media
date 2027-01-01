@@ -892,15 +892,15 @@
         155
       ],
       "control_id": 156,
-      "control_sig": "d2ecab467ca2",
+      "control_sig": "4f0d0bccca13",
       "chat_approved": 1,
       "by": "کاربر (در گفت‌وگو با Claude)",
       "error": null,
       "ig_auto": {
         "version": 1,
         "scheduled_for": "2026-12-31T20:30:00+03:30",
-        "status": "scheduled",
-        "at": "2026-12-23T11:58:29+00:00",
+        "status": "published",
+        "at": "2027-01-01T07:18:33+00:00",
         "metricool_id": "482240022",
         "uuid": "511417177939397719"
       },
